@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+www/
+pack_source/required/*.jar
+pack_source/optional/*.jar

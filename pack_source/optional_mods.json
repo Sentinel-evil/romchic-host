@@ -1,0 +1,37 @@
+{
+  "sodium-neoforge-0.8.13+mc1.21.1.jar": {
+    "name": "Sodium",
+    "description": "High-FPS rendering engine.",
+    "defaultEnabled": true
+  },
+  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar": {
+    "name": "Iris Shaders",
+    "description": "Enables shader packs (requires Sodium).",
+    "defaultEnabled": true
+  },
+  "SSRD-1.8.8-1.21.1.jar": {
+    "name": "Separate Sable Render Distance",
+    "description": "Separate render distance control for Sable/Create Aeronautics (requires Sodium).",
+    "defaultEnabled": true
+  },
+  "DistantHorizons-3.3.2-1.21.1-fabric-neoforge.jar": {
+    "name": "Distant Horizons",
+    "description": "Distant LOD terrain rendering to see far-off floating islands (heavier RAM/CPU).",
+    "defaultEnabled": false
+  },
+  "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar": {
+    "name": "Sound Physics Remastered",
+    "description": "Realistic cave and mineshaft reverb (pairs with Simple Voice Chat).",
+    "defaultEnabled": true
+  },
+  "world_preview-1.3.1.jar": {
+    "name": "World Preview",
+    "description": "Client-side seed, biome, heightmap, and structure preview on world creation (supports modded worldgen).",
+    "defaultEnabled": true
+  },
+  "Chunky-NeoForge-1.4.23.jar": {
+    "name": "Chunky NeoForge 1.4.23",
+    "description": "Optional client-side mod.",
+    "defaultEnabled": true
+  }
+}
